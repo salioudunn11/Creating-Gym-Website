@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mamadou Fitness</title>
+
+<style>
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: gold;
+    font-size: 50px;
+}
+
+h2 {
+    color: gold;
+}
+
+p {
+    width: 80%;
+    margin: auto;
+    font-size: 20px;
+}
+
+img {
+    border: 5px solid gold;
+    margin-top: 20px;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 75%;
+    color: white;
+}
+
+table, th, td {
+    border: 2px solid gold;
+    padding: 15px;
+}
+
+a {
+    color: gold;
+    font-size: 25px;
+}
+</style>
+
+<script type="text/javascript">
+/* JavaScript image array as a slideshow */
+
+var pictures = ["BackBlock.png", "Blackman.png", "lesson.png", "dance.png", "counter.png", "transformation.png"];
+var count = 0;
+
+function changePicture()
+{
+    document.getElementById("mainPicture").src = pictures[count];
+
+    if (count < pictures.length - 1)
+    {
+        count++;
+    }
+    else
+    {
+        count = 0;
+    }
+
+    setTimeout("changePicture()", 2000);
+}
+</script>
+
+</head>
+
+<body id="top" onload="changePicture()">
+
+<!-- Main gym information page black and gold -->
+
+<h1>Mamadou Fitness</h1>
+
+<img src="MamadouGym.png" width="700" height="400" alt="Mamadou Fitness Logo">
+
+<br><br>
+
+<img id="mainPicture" src="BackBlock.png" width="700" height="400" alt="Gym Slideshow">
+
+<br><br>
+
+<h2>About Mamadou Fitness</h2>
+
+<p>
+This gym is a Black owned business that I built with a real purpose. I wanted to give back to the community I grew up in and create a space where people can focus on getting healthier and stronger. It is more than just a place to work out. It is somewhere you can come to stay consistent, clear your mind, and actually see yourself improve over time.
+</p>
+
+<br>
+
+<p>
+Everything in here was chosen with care. Whether you are trying to lose weight, gain muscle, improve your confidence, or simply become healthier, Mamadou Fitness is built to support everybody. The goal is to build a stronger body, stronger mind, and stronger community.
+</p>
+
+<br><br>
+
+<h2>Gym Address</h2>
+
+<p>
+Mamadou Fitness<br>
+145 Malcolm X Boulevard<br>
+Brooklyn, New York 11221
+</p>
+
+<br><br>
+
+<h2>Opening Hours</h2>
+
+<table>
+<tr>
+    <th>Days</th>
+    <th>Hours</th>
+</tr>
+<tr>
+    <td>Monday - Friday</td>
+    <td>5:00 AM - 11:00 PM</td>
+</tr>
+<tr>
+    <td>Weekends</td>
+    <td>5:00 AM - 7:00 PM</td>
+</tr>
+</table>
+
+<br><br>
+
+<h2>Membership Prices</h2>
+
+<table>
+<tr>
+    <th>Membership</th>
+    <th>Price</th>
+    <th>Benefits</th>
+</tr>
+<tr>
+    <td>Basic</td>
+    <td>$20/month</td>
+    <td>Gym access and workout equipment</td>
+</tr>
+<tr>
+    <td>Gold</td>
+    <td>$45/month</td>
+    <td>Gym access, classes, and trainer support</td>
+</tr>
+<tr>
+    <td>Platinum</td>
+    <td>$80/month</td>
+    <td>All access, trainer support, and African dance classes</td>
+</tr>
+</table>
+
+<br><br>
+
+<h2>Meet Our Trainers</h2>
+
+<p>
+Coach Mamadou helps members with strength training, weight loss, and staying consistent.
+</p>
+
+<br>
+
+<p>
+Coach Hawa teaches African dance every Thursday and helps members improve cardio, rhythm, and confidence.
+</p>
+
+<br>
+
+<p>
+Coach Tyzo works with beginners and helps them learn proper form, safe workouts, and muscle building.
+</p>
+
+<br><br>
+
+<h2>Special Programs</h2>
+
+<p>
+African dance classes are every Thursday. Military members and veterans get 50% off their membership.
+</p>
+
+<br><br>
+
+<a href="Membership.html">Click Here To Sign Up</a>
+
+<br><br>
+
+<a href="#top">Back To The Top</a>
+
+</body>
+</html>

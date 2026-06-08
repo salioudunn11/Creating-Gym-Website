@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mamadou Fitness Membership</title>
+
+<style>
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1, h2 {
+    color: gold;
+}
+
+form {
+    background-color: #222222;
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+}
+
+select {
+    width: 84%;
+    padding: 10px;
+    margin: 10px;
+}
+
+textarea {
+    width: 80%;
+    height: 100px;
+    margin: 10px;
+}
+
+img {
+    border: 5px solid gold;
+    margin-top: 20px;
+}
+
+table {
+    margin: auto;
+    color: white;
+}
+
+a {
+    color: gold;
+    font-size: 22px;
+}
+</style>
+
+<script type="text/javascript">
+/* JavaScript validation using if statements and getElementById */
+
+var formPictures = ["counter.png", "dance.png", "lesson.png", "transformation.png"];
+var number = 0;
+
+function formSlideShow()
+{
+    document.getElementById("formPicture").src = formPictures[number];
+
+    if (number < formPictures.length - 1)
+    {
+        number++;
+    }
+    else
+    {
+        number = 0;
+    }
+
+    setTimeout("formSlideShow()", 2000);
+}
+
+function validation()
+{
+    var firstname = document.getElementById("firstname").value;
+    var middlename = document.getElementById("middlename").value;
+    var lastname = document.getElementById("lastname").value;
+    var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+    var street = document.getElementById("street").value;
+    var city = document.getElementById("city").value;
+    var state = document.getElementById("state").value;
+    var zipcode = document.getElementById("zipcode").value;
+    var phone = document.getElementById("phone").value;
+    var email = document.getElementById("email").value;
+    var membership = document.getElementById("membership").value;
+    var veteran = document.getElementById("veteran").value;
+    var cardname = document.getElementById("cardname").value;
+    var cardnumber = document.getElementById("cardnumber").value;
+    var expdate = document.getElementById("expdate").value;
+    var cvv = document.getElementById("cvv").value;
+
+    if (firstname == "")
+    {
+        alert("Please Enter Your First Name");
+        return false;
+    }
+
+    if (middlename == "")
+    {
+        alert("Please Enter Your Middle Name");
+        return false;
+    }
+
+    if (lastname == "")
+    {
+        alert("Please Enter Your Last Name");
+        return false;
+    }
+
+    if (username == "")
+    {
+        alert("Please Enter A Username");
+        return false;
+    }
+
+    if (username.length < 4 || username.length > 8)
+    {
+        alert("Username Must Be Between 4 And 8 Characters");
+        return false;
+    }
+
+    if (password == "")
+    {
+        alert("Please Enter A Password");
+        return false;
+    }
+
+    if (password.length < 4 || password.length > 8)
+    {
+        alert("Password Must Be Between 4 And 8 Characters");
+        return false;
+    }
+
+    if (street == "")
+    {
+        alert("Please Enter Your Street Address");
+        return false;
+    }
+
+    if (city == "")
+    {
+        alert("Please Enter Your City");
+        return false;
+    }
+
+    if (state == "")
+    {
+        alert("Please Enter Your State");
+        return false;
+    }
+
+    if (zipcode == "")
+    {
+        alert("Please Enter Your Zip Code");
+        return false;
+    }
+
+    if (isNaN(zipcode))
+    {
+        alert("Zip Code Must Be Numbers Only");
+        return false;
+    }
+
+    if (phone == "")
+    {
+        alert("Please Enter Your Phone Number");
+        return false;
+    }
+
+    if (isNaN(phone))
+    {
+        alert("Phone Number Must Be Numbers Only");
+        return false;
+    }
+
+    if (email == "")
+    {
+        alert("Please Enter Your Email");
+        return false;
+    }
+
+    if (email.indexOf("@") == -1 || email.indexOf(".") == -1)
+    {
+        alert("Please Enter A Valid Email");
+        return false;
+    }
+
+    if (membership == "")
+    {
+        alert("Please Select A Membership");
+        return false;
+    }
+
+    if (veteran == "")
+    {
+        alert("Please Select If You Are A Veteran");
+        return false;
+    }
+
+    if (cardname == "")
+    {
+        alert("Please Enter Name On Card");
+        return false;
+    }
+
+    if (cardnumber == "")
+    {
+        alert("Please Enter Credit Card Number");
+        return false;
+    }
+
+    if (isNaN(cardnumber))
+    {
+        alert("Credit Card Number Must Be Numbers Only");
+        return false;
+    }
+
+    if (expdate == "")
+    {
+        alert("Please Enter Expiration Date");
+        return false;
+    }
+
+    if (cvv == "")
+    {
+        alert("Please Enter CVV");
+        return false;
+    }
+
+    if (isNaN(cvv))
+    {
+        alert("CVV Must Be Numbers Only");
+        return false;
+    }
+
+    alert("Membership Form Submitted Successfully");
+}
+</script>
+
+</head>
+
+<body id="top" onload="formSlideShow()">
+
+<!-- Membership form page -->
+
+<h1>Mamadou Fitness Membership Form</h1>
+
+<img id="formPicture" src="counter.png" width="650" height="350" alt="Membership Slideshow">
+
+<br><br>
+
+<form onsubmit="return validation()">
+
+<h2>Personal Information</h2>
+
+<input type="text" id="firstname" placeholder="First Name">
+<br>
+
+<input type="text" id="middlename" placeholder="Middle Name">
+<br>
+
+<input type="text" id="lastname" placeholder="Last Name">
+<br>
+
+<input type="text" id="username" placeholder="Username 4-8 Characters">
+<br>
+
+<input type="password" id="password" placeholder="Password 4-8 Characters">
+<br>
+
+<h2>Address Information</h2>
+
+<input type="text" id="street" placeholder="Street Address">
+<br>
+
+<input type="text" id="city" placeholder="City">
+<br>
+
+<input type="text" id="state" placeholder="State">
+<br>
+
+<input type="text" id="zipcode" placeholder="Zip Code">
+<br>
+
+<input type="text" id="phone" placeholder="Phone Number">
+<br>
+
+<input type="text" id="email" placeholder="Email">
+<br>
+
+<h2>Select Gender</h2>
+
+<table>
+<tr>
+<td><input type="radio" name="gender"> Male</td>
+<td><input type="radio" name="gender"> Female</td>
+</tr>
+</table>
+
+<h2>Select Membership</h2>
+
+<select id="membership">
+    <option value="">Select Membership</option>
+    <option value="Basic">Basic - $20/month</option>
+    <option value="Gold">Gold - $45/month</option>
+    <option value="Platinum">Platinum - $80/month</option>
+</select>
+
+<h2>Are You A Veteran?</h2>
+
+<select id="veteran">
+    <option value="">Select One</option>
+    <option value="Yes">Yes, I am a veteran</option>
+    <option value="No">No, I am not a veteran</option>
+</select>
+
+<h2>Fitness Goals</h2>
+
+<table>
+<tr>
+<td><input type="checkbox"> Build Muscle</td>
+<td><input type="checkbox"> Fat Loss</td>
+</tr>
+
+<tr>
+<td><input type="checkbox"> Weight Gain</td>
+<td><input type="checkbox"> Be Healthier</td>
+</tr>
+</table>
+
+<h2>Credit Card Information</h2>
+
+<input type="text" id="cardname" placeholder="Name On Card">
+<br>
+
+<input type="text" id="cardnumber" placeholder="Credit Card Number">
+<br>
+
+<input type="text" id="expdate" placeholder="Expiration Date MM/YY">
+<br>
+
+<input type="text" id="cvv" placeholder="CVV">
+<br>
+
+<h2>Medical Issues Or Comments</h2>
+
+<textarea placeholder="Enter any medical issues, injuries, or comments"></textarea>
+
+<br><br>
+
+<input type="submit" value="Submit Form">
+
+<input type="reset" value="Clear Entries">
+
+</form>
+
+<br><br>
+
+<a href="index.html">Back To Home Page</a>
+
+<br><br>
+
+<a href="#top">Back To The Top</a>
+
+</body>
+</html>
